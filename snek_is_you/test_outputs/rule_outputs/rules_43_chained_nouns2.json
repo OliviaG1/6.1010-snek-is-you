@@ -1,0 +1,8 @@
+{
+  "BUG": ["SNEK"],
+  "COMPUTER": ["BUG"],
+  "ROCK": ["WALL"],
+  "SNEK": ["COMPUTER"],
+  "WALL": ["ROCK"],
+  "YOU": ["SNEK", "COMPUTER", "BUG"]
+}

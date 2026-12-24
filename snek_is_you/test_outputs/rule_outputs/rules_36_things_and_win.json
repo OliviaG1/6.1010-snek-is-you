@@ -1,0 +1,6 @@
+{
+  "PUSH": ["COMPUTER", "WALL"],
+  "STOP": ["FLAG"],
+  "WIN": ["FLAG", "COMPUTER", "BUG"],
+  "YOU": ["SNEK"]
+}

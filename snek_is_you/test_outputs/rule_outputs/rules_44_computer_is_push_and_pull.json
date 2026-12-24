@@ -1,0 +1,6 @@
+{
+  "PULL": ["COMPUTER"],
+  "PUSH": ["COMPUTER"],
+  "STOP": ["WALL"],
+  "YOU": ["SNEK"]
+}
